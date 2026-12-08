@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/bmf-san/gondola/compare/2.0.1...2.0.2) (2026-12-07)
+
+
+### Continuous Integration
+
+* run PR automation on pull_request instead of pull_request_target ([#104](https://github.com/bmf-san/gondola/issues/104)) ([cf1b585](https://github.com/bmf-san/gondola/commit/cf1b585bfbdda5e9c37d0e371cbf00792d50142f))
+
 ## [2.0.1](https://github.com/bmf-san/gondola/compare/2.0.0...2.0.1) (2026-06-23)
 
 
